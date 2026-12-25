@@ -1,0 +1,37 @@
+{
+ "OpenCV (CPU)": {
+  "fps_runs": [
+   231.4980078669609,
+   292.2565060533388,
+   289.3967016414577
+  ],
+  "fps_median": 289.3967016414577
+ },
+ "NVDEC, NV12": {
+  "fps_runs": [
+   2718.4092304079395,
+   2721.2320868236316,
+   2716.239854813953
+  ],
+  "fps_median": 2718.4092304079395
+ },
+ "NVDEC, RGB": {
+  "fps_runs": [
+   2706.2588731708947,
+   2717.0147615585524,
+   2708.510627922468
+  ],
+  "fps_median": 2708.510627922468
+ },
+ "env": {
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu132",
+  "ultralytics": "8.4.101",
+  "opencv": "4.10.0",
+  "date": "2026-12-25",
+  "clip": "vehicles-2.mp4 1920x1080 H.264",
+  "model": "yolo26s 640x384"
+ }
+}

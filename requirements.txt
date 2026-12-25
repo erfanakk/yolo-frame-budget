@@ -1,0 +1,6 @@
+torch>=2.14
+torchvision
+ultralytics>=8.4.101
+opencv-python
+pillow
+PyNvVideoCodec==3.0.0

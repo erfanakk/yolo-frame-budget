@@ -1,0 +1,55 @@
+{
+ "OpenCV on CPU + upload small tensor": {
+  "n": 288,
+  "mean": 0.5600072916599351,
+  "p50": 0.532500000190339,
+  "p95": 0.6862999980512541
+ },
+ "PyTorch ops, full upload": {
+  "n": 288,
+  "mean": 2.074774305671983,
+  "p50": 2.0434999987628544,
+  "p95": 2.3513000014645513
+ },
+ "CUDA kernel, full upload": {
+  "n": 288,
+  "mean": 1.7408125000505,
+  "p50": 1.6864000008354196,
+  "p95": 2.075100001093233
+ },
+ "PyTorch ops, frame already on GPU (RGB)": {
+  "n": 288,
+  "mean": 0.46588923606173516,
+  "p50": 0.44630000047618523,
+  "p95": 0.5348999984562397
+ },
+ "CUDA kernel, frame already on GPU (NV12)": {
+  "n": 288,
+  "mean": 0.04650555549940489,
+  "p50": 0.03919999835488852,
+  "p95": 0.05059999966761097
+ },
+ "(full BGR upload alone)": {
+  "n": 288,
+  "mean": 1.7186458333071641,
+  "p50": 1.6971999993984355,
+  "p95": 1.955799998540897
+ },
+ "(CUDA kernel, BGR already on GPU)": {
+  "n": 288,
+  "mean": 0.05148541674770968,
+  "p50": 0.03960000321967527,
+  "p95": 0.14110000120126642
+ },
+ "env": {
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu132",
+  "ultralytics": "8.4.101",
+  "opencv": "4.10.0",
+  "date": "2026-12-25",
+  "clip": "vehicles.mp4 3840x2160 H.264",
+  "model": "yolo26s 640x384"
+ }
+}

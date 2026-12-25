@@ -1,0 +1,223 @@
+{
+ "OpenCV decode + CPU resize, FP32": {
+  "fps_median": 80.68811278593252,
+  "fps_runs": [
+   82.04000390367118,
+   80.68811278593252,
+   80.44987672097767
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 33168,
+   "matched": 33168,
+   "lost": 0,
+   "extra": 0,
+   "mean_iou": 1.0,
+   "unmatched_conf_median": null,
+   "unmatched_conf_max": null
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 12.336495604407808,
+   "p50": 11.659199999485281,
+   "p95": 15.929099998174934
+  }
+ },
+ "side test: OpenCV decode + CUDA kernel": {
+  "fps_median": 81.46258982424948,
+  "fps_runs": [
+   81.46258982424948,
+   83.27440394645771,
+   80.8771280706899
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 33174,
+   "matched": 33151,
+   "lost": 17,
+   "extra": 23,
+   "mean_iou": 0.9998022610021211,
+   "unmatched_conf_median": 0.25026142597198486,
+   "unmatched_conf_max": 0.3036378026008606
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 12.21516015180103,
+   "p50": 11.56144999913522,
+   "p95": 15.676700000767596
+  }
+ },
+ "GPU decode + PyTorch resize": {
+  "fps_median": 141.31908162566822,
+  "fps_runs": [
+   146.5510577443433,
+   141.31908162566822,
+   138.3818057426553
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32496,
+   "matched": 32021,
+   "lost": 1147,
+   "extra": 475,
+   "mean_iou": 0.9909842395383381,
+   "unmatched_conf_median": 0.259726881980896,
+   "unmatched_conf_max": 0.7226069569587708
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 7.041285792812469,
+   "p50": 6.354900000587804,
+   "p95": 10.622499998135027
+  }
+ },
+ "GPU decode + CUDA kernel": {
+  "fps_median": 141.9724529312133,
+  "fps_runs": [
+   141.9724529312133,
+   145.0769007784182,
+   139.9456149809819
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32383,
+   "matched": 31729,
+   "lost": 1439,
+   "extra": 654,
+   "mean_iou": 0.988159043048985,
+   "unmatched_conf_median": 0.2616795599460602,
+   "unmatched_conf_max": 0.7438036799430847
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 7.026643249585798,
+   "p50": 6.348999999318039,
+   "p95": 10.595100000500679
+  }
+ },
+ "+ FP16": {
+  "fps_median": 150.74530418915347,
+  "fps_runs": [
+   150.74530418915347,
+   151.59676972749435,
+   149.06008141530708
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32323,
+   "matched": 31701,
+   "lost": 1467,
+   "extra": 622,
+   "mean_iou": 0.9832725278876421,
+   "unmatched_conf_median": 0.26190733909606934,
+   "unmatched_conf_max": 0.7596682906150818
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 6.645538723170648,
+   "p50": 6.227199999557342,
+   "p95": 8.520499999576714
+  }
+ },
+ "+ CUDA graph": {
+  "fps_median": 428.17559420580767,
+  "fps_runs": [
+   422.8650641562358,
+   433.8557458250938,
+   428.17559420580767
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32323,
+   "matched": 31701,
+   "lost": 1467,
+   "extra": 622,
+   "mean_iou": 0.9832725278876421,
+   "unmatched_conf_median": 0.26190733909606934,
+   "unmatched_conf_max": 0.7596682906150818
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 2.3345729460937967,
+   "p50": 2.211600000009639,
+   "p95": 2.872699998988537
+  }
+ },
+ "+ channels_last": {
+  "fps_median": 505.42705273295826,
+  "fps_runs": [
+   505.42705273295826,
+   520.7668876950443,
+   494.6836073152614
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32341,
+   "matched": 31715,
+   "lost": 1453,
+   "extra": 626,
+   "mean_iou": 0.9832601215887122,
+   "unmatched_conf_median": 0.26178884506225586,
+   "unmatched_conf_max": 0.7596682906150818
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 1.9729304552675067,
+   "p50": 1.8605500008561648,
+   "p95": 2.4516999983461574
+  }
+ },
+ "side test: full pipeline, PyTorch resize": {
+  "fps_median": 497.5068813323664,
+  "fps_runs": [
+   499.7394411898785,
+   484.41151206590365,
+   497.5068813323664
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32428,
+   "matched": 31982,
+   "lost": 1186,
+   "extra": 446,
+   "mean_iou": 0.9849839396003666,
+   "unmatched_conf_median": 0.259765625,
+   "unmatched_conf_max": 0.71875
+  },
+  "latency_ms": {
+   "n": 3822,
+   "mean": 2.024672108820262,
+   "p50": 1.9298000006529037,
+   "p95": 2.456099999108119
+  }
+ },
+ "side test: full pipeline, decode on its own thread": {
+  "fps_median": 495.72298843776906,
+  "fps_runs": [
+   501.65698404349513,
+   466.2655246010782,
+   495.72298843776906
+  ],
+  "vs_baseline": {
+   "baseline_boxes": 33168,
+   "boxes": 32341,
+   "matched": 31715,
+   "lost": 1453,
+   "extra": 626,
+   "mean_iou": 0.9832601215887122,
+   "unmatched_conf_median": 0.26178884506225586,
+   "unmatched_conf_max": 0.7596682906150818
+  }
+ },
+ "env": {
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu132",
+  "ultralytics": "8.4.101",
+  "opencv": "4.10.0",
+  "date": "2026-12-25",
+  "clip": "vehicles-2.mp4 1920x1080 H.264",
+  "model": "yolo26s 640x384"
+ }
+}
