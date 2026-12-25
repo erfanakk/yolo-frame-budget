@@ -4,6 +4,8 @@ Speed up YOLO inference on video in plain Python and PyTorch, one measured chang
 
 **81 to 505 FPS on a 1080p clip, 39 to 483 FPS on a 4K clip**, with the same YOLO26s weights on one RTX 5060 Ti.
 
+Full write-up: [How to Speed Up YOLO Inference in PyTorch: 81 to 505 FPS](https://medium.com/@akbarnezhad1380/how-to-speed-up-yolo-inference-in-pytorch-81-to-505-fps-122a0f75c520)
+
 ![Frames per second after each change](media/fig3_ladder.png)
 
 Side-by-side videos, simple run above and optimized run below: [1. GPU decoding](media/post1_comparison.mp4), [2. CUDA kernel](media/post2_comparison.mp4), [3. everything](media/post3_comparison.mp4)
