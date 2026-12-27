@@ -43,6 +43,15 @@ def test_topk_patch_and_graph_are_identical():
     assert err < 0.05
 
 
+@torch.inference_mode()
+def test_graph_keeps_its_weights():
+    x = yb.pre_kernel(next(yb.frames_cpu()))
+    g = yb.Graph(yb.load(), x.shape, x.dtype)  # nothing else holds the model
+    ref = g(x).clone()
+    junk = [torch.full((1 << 20,), 7.0, device="cuda") for _ in range(40)]  # reuses any freed weights
+    assert torch.equal(g(x), ref), len(junk)
+
+
 if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):

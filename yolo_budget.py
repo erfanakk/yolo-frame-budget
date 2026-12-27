@@ -126,6 +126,7 @@ class Graph:
     """Record the forward pass once as a CUDA graph, then replay it with a single launch."""
 
     def __init__(self, net, shape, dtype):
+        self.net = net  # the graph replays on raw GPU addresses, so the weights must stay alive
         self.x = torch.zeros(shape, dtype=dtype, device=DEV)
         for _ in range(5):  # let cuDNN pick kernels and Detect cache its anchors before capture
             net(self.x)
